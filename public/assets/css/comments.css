@@ -1,0 +1,6 @@
+.comment-list { font-family: Arial, sans-serif; color: #e6edf3; }
+.comment-item { background:#0f1720; padding:14px; border-radius:6px; margin-bottom:12px; }
+.comment-meta strong { color:#58a6ff; }
+.comment-actions button { margin-right:8px; background:transparent; color:#ddd; border:none; cursor:pointer; }
+.reply-item { background:#0b1220; padding:10px; border-radius:6px; margin-top:8px; }
+.btn-like { font-size:14px; }
